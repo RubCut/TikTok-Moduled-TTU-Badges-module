@@ -33,6 +33,6 @@ After OFRepo approves this stable URL, later valid versions appear automatically
 Do not replace ZIP bytes without increasing `versionCode` or move the descriptor
 URL without review. See the [OFRepo descriptor format](https://github.com/RubCut/TModuled-OFRepo/blob/main/docs/EXTERNAL_MODULE_DESCRIPTOR.md).
 
-Installation through an external descriptor needs a manager that supports this
-format. Manager `1.0.3` rejects the new card fields; importing the ZIP directly
-still uses the existing module format.
+Installation through this descriptor requires [manager 1.0.4 or later](https://github.com/RubCut/TIkTok-Moduled/releases/tag/v1.0.4).
+Manager `1.0.3` rejects the new card fields; importing the ZIP directly still uses
+the existing module format.
