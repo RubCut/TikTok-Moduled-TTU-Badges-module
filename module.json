@@ -1,0 +1,23 @@
+{
+  "id": "dev.moduled.tiktok_you_badges",
+  "name": "TikTok You Badges",
+  "description": "Показывает значки владельцев TikTok You рядом с именами по публичному списку UID. Поддерживает персональные изображения и локальный кэш.",
+  "version": "1.0.6",
+  "versionCode": 7,
+  "apiVersion": 1,
+  "entrypoint": "dev.moduled.badges.TikTokYouBadgesModule",
+  "targetPackages": ["com.zhiliaoapp.musically"],
+  "downloadUrl": "https://github.com/RubCut/TikTok-Moduled-TTU-Badges-module/releases/download/1.0/tiktok-you-badges-module.zip",
+  "archiveSha256": "5314fa0f2792f67d5e6d85964d58368a073ed3b6f3f5770f20ef2614c99504cc",
+  "summary": "Shows TikTok You community badges next to account names, with custom images and an offline cache. This module cannot purchase badges.",
+  "type": "Interface",
+  "tags": ["badges", "TikTok You"],
+  "license": "MIT",
+  "testingAndLimitations": "The author reported working on TikTok 48.0.4 in OFRepo issue #1. No new device test was performed for this descriptor migration; other TikTok versions are unverified. Uses the public TikTok You UID badge list and custom images with a local cache. These are community badges, not TikTok verification marks; this module cannot purchase badges.",
+  "authorName": "RubCut",
+  "authorUrl": "https://github.com/RubCut",
+  "sourceUrl": "https://github.com/RubCut/TikTok-Moduled-TTU-Badges-module",
+  "compatibility": {
+    "versions": ["48.0.4"]
+  }
+}
